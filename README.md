@@ -2,6 +2,8 @@
 
 ROS 2 C++ driver and image publisher for the **FD-USB-02B10 Underwater Binocular USB Camera**. Captures hardware-compressed MJPEG streams via V4L2, splits side-by-side stereo frames into synchronized left and right topics, and supports live parameter reconfiguration and automatic USB reconnection at runtime.
 
+![fd-usb-02b10-demo](https://github.com/user-attachments/assets/fccd5800-871c-4fdc-a4d6-6039095eed6d)
+
 ---
 
 ## Features
